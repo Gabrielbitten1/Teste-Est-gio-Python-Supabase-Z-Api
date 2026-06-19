@@ -1,7 +1,3 @@
-"""Lê contatos cadastrados no Supabase e envia uma mensagem personalizada
-para cada um via Z-API (WhatsApp).
-"""
-
 import logging
 import os
 import sys
